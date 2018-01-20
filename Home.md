@@ -1,7 +1,7 @@
 Welcome to the cmstat wiki!
 
 # Error Message Style Guide
-[http://style.tidyverse.org/error-messages.html]
+(http://style.tidyverse.org/error-messages.html)
 
 # Some useful functions
 
