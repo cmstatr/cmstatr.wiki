@@ -1,5 +1,8 @@
 Welcome to the cmstat wiki!
 
+# Error Message Style Guide
+[http://style.tidyverse.org/error-messages.html]
+
 # Some useful functions
 
 For a normal distribution, the k-factor for B-Basis is as follows. For A-Basis, replace the 0.90 with 0.99.
